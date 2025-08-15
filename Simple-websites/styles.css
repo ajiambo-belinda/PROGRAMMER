@@ -1,0 +1,112 @@
+/* General Styles */
+body {
+    font-family: Arial, Helvetica, sans-serif
+    background-color: #996600;
+     margin: 0;
+    padding: 0 15px;
+    color: #4169E1;
+}
+
+header {
+   background-color: #996600;
+    color: white;
+    text-align: center;
+    padding: 30px 0 20px;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8em;
+    font-weight: 700;
+}
+
+header h2 {
+    margin: 5px 0 25px;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 1.5em;
+}
+
+nav {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: #cce3ff;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 0 14px;
+    padding: 5px 0;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #00509e;
+     text-decoration: underline;
+}
+
+section {
+    background: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgb(0 0 0 / 0.1);
+}
+
+section h3 {
+   color: #800000;
+    border-bottom: 3px solid #ffbf00; padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+section p {
+    font-size: 1.15em;
+    line-height: 1.6;
+}
+
+ul {
+    margin-left: 20px;
+    font-size: 1.1em;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer Styling */
+footer {
+    background-color: #996600;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 1em;
+}
+
+/* Link Styling */
+a {
+    color: #00509e;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #00509e;
+}
+
+/* Add a little padding to the last sections for spacing */
+#contact, #location {
+    padding-bottom: 15px;
+}
